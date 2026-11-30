@@ -1729,14 +1729,14 @@ testing = ["coverage", "pytest", "pytest-benchmark"]
 
 [[package]]
 name = "poetry"
-version = "2.5.1"
+version = "2.5.2"
 description = "Python dependency management and packaging made easy."
 optional = false
 python-versions = "<4.0,>=3.10"
 groups = ["main"]
 files = [
-    {file = "poetry-2.5.1-py3-none-any.whl", hash = "sha256:3f7910abc667ce0c33a67e306baf017acdec1c8eeec4aa64d176e530d8338a61"},
-    {file = "poetry-2.5.1.tar.gz", hash = "sha256:19fbd566efced512be58989a756aa1333cdc9b6aabb4fc84fd1ec9d29ee74874"},
+    {file = "poetry-2.5.2-py3-none-any.whl", hash = "sha256:fa8f10da214f180c11a55e0a468d4ca9d05d984c14de4d5c53e404fe4eec8215"},
+    {file = "poetry-2.5.2.tar.gz", hash = "sha256:131d6a565f809436918a5aafed34e7013038fc73b4f7b64640dc278f14adc4ea"},
 ]
 
 [package.dependencies]
@@ -1750,7 +1750,7 @@ installer = ">=0.7.0,<2.0.0"
 keyring = ">=25.1.0,<26.0.0"
 packaging = ">=24.2"
 pbs-installer = {version = ">=2025.6.10", extras = ["download", "install"]}
-pkginfo = ">=1.12,<2.0"
+pkginfo = ">=1.12,<3.0"
 platformdirs = ">=3.0.0,<5"
 poetry-core = "2.5.0"
 pyproject-hooks = ">=1.0.0,<2.0.0"
@@ -2511,14 +2511,14 @@ widechars = ["wcwidth"]
 
 [[package]]
 name = "terra-scientific-pipelines-service-api-client"
-version = "8.0.52"
+version = "8.0.55"
 description = "Terra Scientific Pipelines Service"
 optional = false
 python-versions = "*"
 groups = ["main"]
 files = [
-    {file = "terra_scientific_pipelines_service_api_client-8.0.52-py3-none-any.whl", hash = "sha256:082de47be406d7f87cc8f1175881310887ea53fc551801bb6f445e5f07ffae9e"},
-    {file = "terra_scientific_pipelines_service_api_client-8.0.52.tar.gz", hash = "sha256:bb652e58403a6fe50c347c918fdd4461b8a453a6e01906f8598964db2a668d68"},
+    {file = "terra_scientific_pipelines_service_api_client-8.0.55-py3-none-any.whl", hash = "sha256:ea5e3370f28bcfe9302b84a8a5b6e73bccf54c1c25837f5ae8817686c890e740"},
+    {file = "terra_scientific_pipelines_service_api_client-8.0.55.tar.gz", hash = "sha256:5ae2c93ddf580b74318d5ddc4d1c1ef750b48a27bde6b2df5b7b8c046e83710e"},
 ]
 
 [package.dependencies]
@@ -2775,4 +2775,4 @@ test = ["pytest"]
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.12"
-content-hash = "84a157952702c1966e0d5585090306761aa05811302ef30099a27e4212395159"
+content-hash = "863ae89a64f0357bfad6c046a061377dbd87d7b0c6fbbda94e260461e10ae7be"
